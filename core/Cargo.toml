@@ -20,7 +20,7 @@ crc32fast = "1"
 getrandom = "0.4"
 hex = "0.4"
 thiserror = "2"
-yara-x = { version = "=1.24.0", default-features = false, features = ["constant-folding", "exact-atoms", "fast-regexp", "math-module", "string-module", "hash-module"] }
+yara-x = { version = "=1.25.0", default-features = false, features = ["constant-folding", "exact-atoms", "fast-regexp", "math-module", "string-module", "hash-module"] }
 
 [profile.release]
 panic = "unwind"
